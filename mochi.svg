@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Gemini Desktop Pet">
+  <style>
+    @media (max-width:32px) {
+      .smile { display:none }
+      .eyes { stroke-width:12; transform:translateY(3px) }
+      .outline { stroke-width:8 }
+    }
+  </style>
+  <defs>
+  <linearGradient id="glow" x1="18%" x2="85%" y1="75%" y2="22%"><stop stop-color="#2b8dfb"/><stop offset=".27" stop-color="#38c8c1"/><stop offset=".56" stop-color="#ffe881"/><stop offset=".8" stop-color="#ff8c61"/><stop offset="1" stop-color="#ff5474"/></linearGradient>
+  <path id="light" d="M57 13Q64 -2 71 13C80 36 88 48 115 57Q130 64 115 71C91 79 80 91 71 115Q64 130 57 115C48 90 39 80 13 71Q-2 64 13 57C39 48 48 38 57 13Z"/>
+  </defs>
+  <g stroke-linejoin="round">
+  <use href="#light" fill="#fff6e9" stroke="#fff6e9" stroke-width="11"/>
+  <use class="outline" href="#light" fill="url(#glow)" stroke="#232035" stroke-width="6"/>
+  <g stroke="#232035" stroke-linecap="round" stroke-width="8.8">
+  <path class="eyes" d="M46 57v7m36 -7v7"/>
+  <path class="smile" d="M57 72q7 7 14 0" stroke-width="5.5" fill="none"/>
+  </g>
+  </g>
+</svg>
