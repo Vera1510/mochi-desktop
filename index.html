@@ -8,7 +8,8 @@
     <link rel="icon" href="./mochi.svg" type="image/svg+xml" />
     <title>Mochi · Gemini Desktop Pet 桌面寵物</title>
     <style>#mochi-arrival{box-sizing:border-box;text-align:center;color:#2c241f;background:#fff0cd;place-items:center;min-height:100svh;padding:24px 18px;font:17px/1.7 Nunito Variable,Microsoft JhengHei,sans-serif;display:grid}#mochi-arrival section{overflow-wrap:anywhere;width:100%;min-width:0;max-width:26em}#mochi-arrival img{margin:0 auto 8px;display:block}#mochi-arrival h1{letter-spacing:-2px;margin:0;font:900 48px/1.2 Nunito Variable,sans-serif}#mochi-arrival p{margin:16px 0}#mochi-arrival small{color:#624d39;font-size:15px;display:block}#mochi-arrival a{color:#8e3025;text-underline-offset:3px;text-decoration:underline}#mochi-arrival a:focus-visible{outline-offset:5px;outline:3px solid #82332a}#mochi-arrival .installer{color:#2c241f;box-sizing:border-box;background:#ffcd53;border:2px solid;border-radius:20px 16px 24px 14px;max-width:100%;margin:5px 0;padding:10px 18px;font-weight:800;text-decoration:none;display:inline-block;box-shadow:2px 3px #2c241f}#mochi-arrival .installer small{color:inherit;font-size:13px;font-weight:500}#mochi-arrival .artifact{margin:10px auto}#mochi-arrival [data-copy=preview]{color:#8e3025}#mochi-arrival [role=status],#mochi-arrival[data-wait] .basic{display:none}#mochi-arrival[data-wait] [role=status]{display:block}#mochi-arrival [role=status] svg{margin:10px auto;display:block}@media (prefers-reduced-motion:no-preference){#mochi-arrival[data-wait] img{animation:1.3s ease-in-out infinite mochi-stretch}#mochi-arrival[data-wait] path{animation:1.3s ease-in-out infinite mochi-ink}}@keyframes mochi-stretch{50%{transform:translateY(-6px)rotate(12deg)scale(1.07)}}@keyframes mochi-ink{0%{stroke-dashoffset:100px}70%,to{stroke-dashoffset:0}}</style>
-    <script type="module" crossorigin src="./assets/index-D2ytrsLA.js"></script>
+    <style>#mac-builds .mac-terms{display:block;margin:6px auto 1px;max-width:54ch;color:var(--muted);font-size:13px;line-height:1.55;text-wrap:pretty}.mac-body{overflow-wrap:anywhere}</style>
+    <script type="module" crossorigin src="./assets/index-mac-fde85bdb2e5dc9f5.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-CawP1kdl.css">
   </head>
   <body>
@@ -24,13 +25,16 @@
             <span data-copy="loading">小貓正在伸懶腰…</span>
           </div>
           <div class="basic">
+            <noscript><nav aria-label="Language"><a lang="zh-TW" hreflang="zh-TW" href="./nojs-zh-TW.html">繁體中文</a> · <a lang="zh-CN" hreflang="zh-CN" href="./nojs-zh-CN.html">简体中文</a> · <a lang="en" hreflang="en" href="./nojs-en.html">English</a> · <a lang="ja" hreflang="ja" href="./nojs-ja.html">日本語</a></nav></noscript>
             <p data-copy="pitch">離線也有小貓陪你敲鍵盤。<br/>連上 Gemini API 金鑰就能聊。</p>
             
     
     <a class="installer" href="https://github.com/Vera1510/mochi-desktop/releases/download/v0.5.34/gemini-desktop-pet-0.5.34-win-x64.exe" download><span data-copy="win">下載 Windows 版</span></a>
     <p><small>v0.5.34 · Windows x64 · <span data-copy="warning">Windows 安裝檔尚未簽章。安裝前請核對來源和</span> <a href="https://github.com/Vera1510/mochi-desktop/releases/download/v0.5.34/SHA256SUMS.txt" download>SHA-256</a></small></p>
-    <p><strong data-copy="macTesting">Mac 版測試中，尚未開放下載。</strong>
-      <small data-copy="macHint">可先到蘋果選單 →「關於這台 Mac」查看晶片或處理器。</small></p>
+    <a class="installer" href="https://github.com/Vera1510/mochi-desktop/releases/download/v0.5.42/gemini-desktop-pet-0.5.42-mac-arm64.dmg" download><span data-copy="mac">下載 macOS 版</span><small>Apple Silicon · v0.5.42</small></a>
+    <p><small><span data-copy="macCaution">Mac 未經 Apple 公證 · 請核對下載來源與 SHA-256。若出現損毀或惡意軟體警告，請停止安裝。</span> <a href="https://github.com/Vera1510/mochi-desktop/releases/download/v0.5.42/SHA256SUMS-mac-arm64.txt" download>Mac SHA-256</a></small></p>
+    <p><small><span data-copy="chipHint">可到蘋果選單 →「關於這台 Mac」查看晶片或處理器。</span> <span data-copy="chipStatus">Intel 版測試中，尚未開放下載。</span></small></p>
+    <p><small><span data-copy="update">更新後請重新檢查需要的系統權限。</span> <span data-copy="api">聊天請用自己的 Gemini API 金鑰。API 費用依專案而定，與 Google AI 訂閱分開計費。</span></small></p>
             <p><small><a href="" data-copy="reload">啟用 JavaScript 後重新載入，即可試玩。</a></small></p>
           </div>
         </section>
@@ -52,10 +56,7 @@
             loading: '小猫正在伸懒腰…',
             pitch: '即使离线，小猫也能陪你打字。连接 Gemini API 密钥就能聊。',
             win: '下载 Windows 版', mac: '下载 macOS',
-            macTesting: 'Mac 版测试中，尚未开放下载。',
             macHint: '可先到苹果菜单 →“关于本机”查看芯片或处理器。',
-            chip: '打开苹果菜单 →“关于本机”。芯片显示 Apple 就选 Apple Silicon，处理器显示 Intel 就选 Intel。',
-            notarization: 'Mac 版未经 Apple 公证。请核对来源和 SHA-256。如果提示已损坏或含恶意软件，请停止安装。',
             warning: 'Windows 安装包未签名，请核对来源和',
             preview: '这是预览页，安装包和校验文件暂未开放下载。',
             demo: '此试玩页未附安装包。',
@@ -65,10 +66,7 @@
             loading: 'Mochi is stretching…',
             pitch: 'Type together offline. To chat, connect your Gemini API key. The desktop app is in Chinese.',
             win: 'Download for Windows', mac: 'Download for macOS',
-            macTesting: 'The Mac app is still in testing and isn’t available for download yet.',
             macHint: 'To check your chip or processor, open the Apple menu → About This Mac.',
-            chip: 'Open the Apple menu → About This Mac. Choose Apple Silicon if Chip says Apple, or Intel if Processor says Intel.',
-            notarization: 'The Mac app is not notarized by Apple. Verify the source and SHA-256. Stop if macOS reports damage or malware.',
             warning: 'Unsigned Windows installer. Check the source and',
             preview: 'Preview only. Installers and checksums aren’t available for download yet.',
             demo: 'No installer in this preview.',
@@ -78,10 +76,7 @@
             loading: 'Mochi が伸びをしています…',
             pitch: 'オフラインでも一緒にタイピング。Gemini API キーでおしゃべりも。アプリの表示は中国語です。',
             win: 'Windows版をダウンロード', mac: 'macOS版をダウンロード',
-            macTesting: 'Mac 版はテスト中のため、まだダウンロードできません。',
             macHint: 'Apple メニュー →「このMacについて」でチップやプロセッサを確認できます。',
-            chip: 'Apple メニュー →「このMacについて」を開きます。「チップ」に Apple とあれば Apple Silicon、「プロセッサ」に Intel とあれば Intel を選んでください。',
-            notarization: 'Mac 版は Apple 未公証です。入手元と SHA-256 を確認してください。破損やマルウェアの警告が出たら中止してください。',
             warning: 'Windows 版は未署名です。入手元とハッシュ値をご確認ください。',
             preview: 'プレビュー版です。インストーラとチェックサムはまだダウンロードできません。',
             demo: '体験版のためダウンロードはできません。',
@@ -89,6 +84,7 @@
           }
         }[language]
         if (intro) {
+          Object.assign(intro,{"zh-CN":{"pitch":"即使离线，小猫也能陪你打字。连接 Gemini API 密钥就能聊。","win":"下载 Windows 版","warning":"Windows 安装包未签名，请核对来源和","mac":"下载 macOS 版","reload":"启用 JavaScript 后重新载入，即可试玩。","chipStatus":"Intel 版测试中，暂未开放下载。","macCaution":"Mac 未经 Apple 公证 · 请核对下载来源和 SHA-256。若出现损坏或恶意软件警告，请停止安装。","update":"更新后请重新检查需要的系统权限。","api":"聊天请用自己的 Gemini API 密钥。API 费用取决于项目，与 Google AI 订阅分开计费。","chipHint":"可先到苹果菜单 →“关于本机”查看芯片或处理器。"},"en":{"pitch":"Type together offline. To chat, connect your Gemini API key. The desktop app is in Chinese.","win":"Download for Windows","warning":"Unsigned Windows installer. Check the source and","mac":"Download for macOS","reload":"Enable JavaScript and reload to try Mochi.","chipStatus":"Intel is still in testing. No download is available yet.","macCaution":"Mac not notarized by Apple · Check the source and SHA-256. Stop if macOS reports damage or malware.","update":"After updating, recheck permissions for the features you use.","api":"Chat uses your own Gemini API key. API charges depend on your project and are separate from your Google AI subscription.","chipHint":"To check your chip or processor, open the Apple menu → About This Mac."},"ja":{"pitch":"オフラインでも一緒にタイピング。Gemini API キーでおしゃべりも。アプリの表示は中国語です。","win":"Windows版をダウンロード","warning":"Windows 版は未署名です。入手元とハッシュ値をご確認ください。","mac":"macOS 版をダウンロード","reload":"JavaScript を有効にして再読み込みすると体験できます。","chipStatus":"Intel 版はテスト中です。まだダウンロードできません。","macCaution":"Mac は Apple 未公証 · 入手元と SHA-256 を確認し、破損やマルウェアの警告が出たらインストールを中止してください。","update":"更新後は使う機能の権限を再確認してください。","api":"チャットにはご自身の Gemini API キーが必要です。API 料金はプロジェクトにより異なり、Google AI の契約とは別に請求されます。","chipHint":"Apple メニュー →「このMacについて」でチップやプロセッサを確認できます。"}}[language])
           for (const element of arrival.querySelectorAll('[data-copy]')) {
             element.textContent = intro[element.dataset.copy]
           }
